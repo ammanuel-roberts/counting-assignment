@@ -1,4 +1,4 @@
-# hello_app
+# counting assignment
 
 A new Flutter project.
 
